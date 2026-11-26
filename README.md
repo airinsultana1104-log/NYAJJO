@@ -1,2 +1,22 @@
 # NYAJJO
-: AI fair-price and safe-produce platform for vegetable farmers in Bangladesh.
+AI fair-price and safe-produce platform for vegetable farmers and consumers in Jashore, Bangladesh (Aethermind 2026).
+
+## Problem
+(to be updated after survey)
+
+## Solution
+(to be updated)
+
+## Team
+- Airin Sultana Shithil – Team Lead & Technical Lead – Product, Research & Core Development
+- Sadia Sultana – Assistant Technical Lead – AI & Software Development
+- Nasrin Sultana Rima – QA & Research Lead – Testing, Debugging & Surveys
+
+## Data sources
+- AgriPriceBD daily vegetable price dataset, Mendeley Data, CC BY 4.0 – https://data.mendeley.com/datasets/bkmxnrn3hn
+
+## AI tools used
+- Claude (research and planning)
+
+## License
+MIT
