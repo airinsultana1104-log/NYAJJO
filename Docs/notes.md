@@ -15,4 +15,9 @@
 ## Problem evidence
 - CPD: green chilli farm-to-retail markup 116%, onion 87%
 - Source: The Business Standard, 04 June 2026 – https://www.tbsnews.net/bangladesh/middlemen-push-green-chilli-prices-116-onion-prices-87-cpd-1453926
-- Use: pitch slide 1 (problem)
+- Use: pitch slide 1 (problem)## DAM price check (27 Nov)
+- Dhaka weekly retail, Dhaka wholesale and Khulna daily retail PDFs, Oct–Nov 2026 (kept outside the repo until Dec 11)
+- Dhaka weekly retail has only chilli and pumpkin; Khulna is used as a proxy for Jashore
+- Nov: Dhaka chilli wholesale → retail markup 64–100%
+- Khulna retail ≈ Dhaka retail; pumpkin is cheaper in Dhaka than Khulna (supports routing)
+- No farm-gate price on DAM site: get it from the Jashore field survey + news

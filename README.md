@@ -14,9 +14,11 @@ AI fair-price and safe-produce platform for vegetable farmers and consumers in J
 
 ## Data sources
 - AgriPriceBD daily vegetable price dataset, Mendeley Data, CC BY 4.0 – https://data.mendeley.com/datasets/bkmxnrn3hn
+- Department of Agricultural Marketing (DAM), Govt. of Bangladesh – Dhaka weekly retail, Dhaka wholesale and Khulna daily retail price reports, Oct–Nov 2026 – https://dam.gov.bd
 
 ## AI tools used
 - Claude (research and planning)
+- Claude (extracted DAM price PDFs into an Excel sheet; values checked by the team)
 
 ## License
 MIT
