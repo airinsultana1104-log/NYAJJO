@@ -7,3 +7,5 @@ Project notes## Price data (AgriPriceBD)
 - CPD: green chilli farm-to-retail markup 116%, onion 87%
 - Source: The Business Standard, date 04 June, 2026, 02:18 pm – https://www.tbsnews.net/bangladesh/middlemen-push-green-chilli-prices-116-onion-prices-87-cpd-1453926
 - Use: pitch slide 1 (problem)
+
+-Sadia Sultana- Assistant Technical Lead
