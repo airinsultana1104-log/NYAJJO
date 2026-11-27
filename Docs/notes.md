@@ -21,3 +21,8 @@
 - Nov: Dhaka chilli wholesale → retail markup 64–100%
 - Khulna retail ≈ Dhaka retail; pumpkin is cheaper in Dhaka than Khulna (supports routing)
 - No farm-gate price on DAM site: get it from the Jashore field survey + news
+## Jashore market directory (DAM, 27 Nov)
+- Jashore district: 8 markets listed across 4 of 8 upazilas (haat days, type and counts are empty)
+- Pilot: Jhikargacha, 1 market (Jhikargachha Bazar); next: Navaron Bazar (Sharsha)
+- Scale path: Jhikargacha → Jashore district → Khulna division
+- Full list kept outside the repo until Dec 11
