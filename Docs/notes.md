@@ -3,6 +3,7 @@
 ## Team
 - Airin Sultana Shithil – Team Lead & Technical Lead
 - Sadia Sultana – Assistant Technical Lead
+- Nasrin Sultana Rima – QA & Research Lead
 
 ## Price data (AgriPriceBD)
 - Files: green_chilli.csv, cucumber.csv, sweet_pumpkin.csv (kept outside the repo until Dec 11)
