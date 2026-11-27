@@ -26,3 +26,5 @@
 - Pilot: Jhikargacha, 1 market (Jhikargachha Bazar); next: Navaron Bazar (Sharsha)
 - Scale path: Jhikargacha → Jashore district → Khulna division
 - Full list kept outside the repo until Dec 11
+## TCB check (27 Nov)
+- TCB site: no current daily price file for our crops; DAM Dhaka retail used instead
