@@ -8,4 +8,3 @@ Project notes## Price data (AgriPriceBD)
 - Source: The Business Standard, date 04 June, 2026, 02:18 pm – https://www.tbsnews.net/bangladesh/middlemen-push-green-chilli-prices-116-onion-prices-87-cpd-1453926
 - Use: pitch slide 1 (problem)
 
--Sadia Sultana- Assistant Technical Lead
