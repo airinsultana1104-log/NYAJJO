@@ -28,3 +28,7 @@
 - Full list kept outside the repo until Dec 11
 ## TCB check (27 Nov)
 - TCB site: no current daily price file for our crops; DAM Dhaka retail used instead
+## Weather data (27 Nov)
+- Open-Meteo historical weather, Jhikargacha (23.10, 89.10), daily, 2020-07-01 to 2026-11-25
+- Variables: max/min temperature, precipitation, rain
+- File kept outside the repo until Dec 11
