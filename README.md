@@ -19,10 +19,11 @@ AI fair-price and safe-produce platform for vegetable farmers  in Jashore and co
 - Bangladesh Bureau of Statistics (BBS), Yearbook of Agricultural Statistics of Bangladesh 2025 – https://bbs.gov.bd
 - Google Maps (road distance and drive time)
 - Post-harvest loss studies (World Bank, Ministry of Agriculture, BARI, BAU)
+- DAE registered pesticide lists and PPW database
 
 ## AI tools used
 - Claude (research and planning)
-- Claude: extracted DAM, BBS and Census PDF data into Excel sheets, found post-harvest loss sources and built the loss table, and turned the DAE pesticide lists into one Excel table. All values checked by the team.
+- Claude: extracted DAM, BBS and Census PDF data into Excel sheets, found post-harvest loss sources and built the loss table, and turned the DAE pesticide lists into Excel tables. All values checked by the team.
 
 ## License
 MIT

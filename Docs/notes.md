@@ -47,4 +47,5 @@
 - Files kept outside the repo until Dec 11
 - Nov 29: Checked road distance and drive time from Jhikargacha Bazar to Barabazar (Jashore), Karwan Bazar (Dhaka) and Sonadanga (Khulna) on Google Maps, night and day. Data kept outside the repo until Dec 11.
 - Nov 29: Collected post-harvest loss sources for chilli, cauliflower and cucumber (World Bank 2025, Ministry of Agriculture 2024, BARI, BAU). Data kept outside the repo until Dec 11.
-- Nov 29: Collected registered pesticide lists (DAE, up to 81st PTAC, 2024; 2019 list with cancelled pesticides) and checked crops on the PPW database. Kept outside the repo until Dec 11.
+- Nov 29: Collected registered pesticide lists (DAE, up to 81st PTAC, 2024; 2019 list with cancelled pesticides) and checked crops on the PPW database.
+- Nov 29: Listed common pesticides and short-PHI/bio options (neem, spinosad, pheromone traps) with PHI per crop. Data kept outside the repo until Dec 11.
