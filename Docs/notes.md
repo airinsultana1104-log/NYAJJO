@@ -45,3 +45,4 @@
 - Small/marginal farmers: 91.7%(BD)/90.7%(Jashore)
 - Use: TAM (Bangladesh) → SAM (Jashore) → SOM (Jhikargacha pilot, 50–70 farmers)
 - Files kept outside the repo until Dec 11
+- Nov 29: Checked road distance and drive time from Jhikargacha Bazar to Barabazar (Jashore), Karwan Bazar (Dhaka) and Sonadanga (Khulna) on Google Maps, night and day. Data kept outside the repo until Dec 11.

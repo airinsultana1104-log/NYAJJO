@@ -17,6 +17,7 @@ AI fair-price and safe-produce platform for vegetable farmers  in Jashore and co
 - Department of Agricultural Marketing (DAM), Govt. of Bangladesh – Dhaka weekly retail, Dhaka wholesale and Khulna daily retail price reports, Oct–Nov 2026 – https://dam.gov.bd
 - Open-Meteo Historical Weather API (CC BY 4.0) – https://open-meteo.com
 - Bangladesh Bureau of Statistics (BBS), Yearbook of Agricultural Statistics of Bangladesh 2025 – https://bbs.gov.bd
+- Google Maps (road distance and drive time)
 
 ## AI tools used
 - Claude (research and planning)
