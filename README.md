@@ -22,7 +22,7 @@ AI fair-price and safe-produce platform for vegetable farmers  in Jashore and co
 
 ## AI tools used
 - Claude (research and planning)
-- Claude (extracted DAM, BBS and Census PDF data into Excel sheets; values checked by the team); Claude also found post-harvest loss sources and built the loss table (values checked by the team)
+- Claude: extracted DAM, BBS and Census PDF data into Excel sheets, found post-harvest loss sources and built the loss table, and turned the DAE pesticide lists into one Excel table. All values checked by the team.
 
 ## License
 MIT
