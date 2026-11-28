@@ -20,7 +20,7 @@ AI fair-price and safe-produce platform for vegetable farmers  in Jashore and co
 
 ## AI tools used
 - Claude (research and planning)
-- Claude (extracted DAM price PDFs into an Excel sheet; values checked by the team)
+- Claude (extracted DAM and BBS PDF data into Excel sheets; values checked by the team)
 
 ## License
 MIT
