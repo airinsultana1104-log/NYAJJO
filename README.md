@@ -18,10 +18,11 @@ AI fair-price and safe-produce platform for vegetable farmers  in Jashore and co
 - Open-Meteo Historical Weather API (CC BY 4.0) – https://open-meteo.com
 - Bangladesh Bureau of Statistics (BBS), Yearbook of Agricultural Statistics of Bangladesh 2025 – https://bbs.gov.bd
 - Google Maps (road distance and drive time)
+- Post-harvest loss studies (World Bank, Ministry of Agriculture, BARI, BAU)
 
 ## AI tools used
 - Claude (research and planning)
-- Claude (extracted DAM, BBS and Census PDF data into Excel sheets; values checked by the team)
+- Claude (extracted DAM, BBS and Census PDF data into Excel sheets; values checked by the team); Claude also found post-harvest loss sources and built the loss table (values checked by the team)
 
 ## License
 MIT
