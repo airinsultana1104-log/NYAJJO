@@ -5,7 +5,7 @@ AI fair-price and safe-produce platform for vegetable farmers and consumers in J
 (to be updated after survey)
 
 ## Solution
-(to be updated)
+(to be updated after survey)
 
 ## Team
 - Airin Sultana Shithil – Team Lead & Technical Lead – Product, Research & Core Development
