@@ -1,5 +1,5 @@
 # NYAJJO
-AI fair-price and safe-produce platform for vegetable farmers and consumers in Jashore, Bangladesh (Aethermind 2026).
+AI fair-price and safe-produce platform for vegetable farmers  in Jashore and consumers in Bangladesh (Aethermind 2026).
 
 ## Problem
 (to be updated after survey)
