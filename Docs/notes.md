@@ -32,3 +32,10 @@
 - Open-Meteo historical weather, Jhikargacha (23.10, 89.10), daily, 2020-07-01 to 2026-11-25
 - Variables: max/min temperature, precipitation, rain
 - File kept outside the repo until Dec 11
+## BBS Yearbook 2025 (28 Nov)
+- Jashore 2024-25 production: pumpkin ~13,300 t, tomato ~6,100 t, chilli ~3,400 t, cucumber ~3,250 t
+- Cauliflower: use 2023-24 (~8,860 t); 2024-25 shows a nationwide jump
+- Rough market size (4 crops, Jashore): ~Tk 110 crore/year (production × farmer price)
+- Farmer monthly price swings a lot (tomato ~128 Tk/kg in Oct vs ~11 in Mar): supports forecasting
+- Chilli is listed under spices (Table 3.4.x)
+- File kept outside the repo until Dec 11
