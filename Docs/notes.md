@@ -39,3 +39,9 @@
 - Farmer monthly price swings a lot (tomato ~128 Tk/kg in Oct vs ~11 in Mar): supports forecasting
 - Chilli is listed under spices (Table 3.4.x)
 - File kept outside the repo until Dec 11
+## Agriculture Census 2019 (28 Nov)
+- Bangladesh: 16.88 million agricultural households
+- Jashore:390,431; Jhikargacha: not found in report
+- Small/marginal farmers: 91.7%(BD)/90.7%(Jashore)
+- Use: TAM (Bangladesh) → SAM (Jashore) → SOM (Jhikargacha pilot, 50–70 farmers)
+- Files kept outside the repo until Dec 11
