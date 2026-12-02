@@ -15,7 +15,8 @@
 ## Problem evidence
 - CPD: green chilli farm-to-retail markup 116%, onion 87%
 - Source: The Business Standard, 04 June 2026 – https://www.tbsnews.net/bangladesh/middlemen-push-green-chilli-prices-116-onion-prices-87-cpd-1453926
-- Use: pitch slide 1 (problem)## DAM price check (27 Nov)
+- Use: pitch slide 1 (problem)
+## DAM price check (27 Nov)
 - Dhaka weekly retail, Dhaka wholesale and Khulna daily retail PDFs, Oct–Nov 2026 (kept outside the repo until Dec 11)
 - Dhaka weekly retail has only chilli and pumpkin; Khulna is used as a proxy for Jashore
 - Nov: Dhaka chilli wholesale → retail markup 64–100%
@@ -49,3 +50,13 @@
 - Nov 29: Collected post-harvest loss sources for chilli, cauliflower and cucumber (World Bank 2025, Ministry of Agriculture 2024, BARI, BAU). Data kept outside the repo until Dec 11.
 - Nov 29: Collected registered pesticide lists (DAE, up to 81st PTAC, 2024; 2019 list with cancelled pesticides) and checked crops on the PPW database.
 - Nov 29: Listed common pesticides and short-PHI/bio options (neem, spinosad, pheromone traps) with PHI per crop. Data kept outside the repo until Dec 11.
+## Plan update after field survey (2 Dec)
+- Phone interviews with 9 Jhikargacha farmers: most grow potol; none grow cucumber.
+- Pilot crops changed to potol (pointed gourd), green chilli, cabbage/cauliflower (replaces chilli, cauliflower, cucumber). Older notes above used the old crops.
+- Jashore grows ~13% of Bangladesh's potol (BBS 2024-25); potol added to the BBS and DAM files. Market size to be recalculated for the new crops.
+- Potol, brinjal and cabbage prices added from DAM wholesale and retail reports (Oct–Nov 2026).
+- Karwan Bazar aratdars did not share prices, so Dhaka wholesale prices come from DAM. Farmer-reported commission (faria/mohajon) is labelled "farmer-reported, n=9".
+- Design changes: two layers (price advice for all farmers + verified Dhaka chain for pilot lots); morning aratdar offer, farmer decides by noon; weighed receipt by SMS at the hub; no price premium and no selling priority for badge lots; badge decided by a rapid test at the hub.
+- Survey did not show which pesticides farmers use, so no fixed list: the farmer reports the pesticide by voice call, and NYAJJO gives PHI (DAE list) and MRL (Codex) for that pesticide and crop.
+- Codex MRLs collected for 7 common pesticides x 6 crops; potol uses the Codex "fruiting vegetables, cucurbits" group. Chlorpyrifos and carbendazim have no current Codex MRLs. BFSA 2017 still to check.
+- All data files kept outside the repo until Dec 11.
