@@ -40,5 +40,6 @@ NYAJJO gives every farmer a fair price before they sell, and a safer chain to th
 - Claude: extracted Codex MRLs into an Excel table, entered survey transcripts into the survey sheet, and helped draft the survey questions and project document. All checked by the team.- Claude: extracted Codex MRLs into an Excel table, entered survey transcripts into the survey sheet, and helped draft the survey questions and project document. All checked by the team.
 - Claude helped find pesticide test options and lab fees (BFSA Lab Repository); the team checked them.
 Claude helped find SMS/IVR prices; the team checked the sources and the calculation
+- Claude helped turn our competitor research into a table; the team collected the sources.
 ## License
 MIT

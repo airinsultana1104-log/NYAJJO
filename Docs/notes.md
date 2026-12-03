@@ -75,3 +75,10 @@
 - Voice/IVR: Teletalk Voice Broadcasting System, 0.72 Tk per minute (20 s minimum), supports keypad input; VAT extra.
 - Pilot estimate: about 2,000 Tk a month (Layer 1 Bangla SMS for 60 farmers, voice calls, spray-log callbacks, receipt SMS).
 - Sources: sms.net.bd/Pricing, teletalk.com.bd/vas/voice-broadcasting-system-vbs
+
+## Competitor research (4 Dec)
+- Checked 6 platforms from their own websites: iFarmer, Krishi Shwapno, Fashol, Agroshift, Deshifarmer, Khaas Food; plus DAM's government price lists.
+- They buy produce, lend, or sell to consumers. NYAJJO does none of these: it gives every farmer a morning price for nearby markets and an optional chain where the farmer keeps the choice.
+- Closest player: Fashol (hubs in Jashore since 2020), a possible partner.
+- Government prices are not binding: TCB found markets nowhere near DAM's set prices (Dhaka Tribune).
+- Full table: in the pitch deck.
