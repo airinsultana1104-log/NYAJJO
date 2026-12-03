@@ -70,3 +70,8 @@
 - Badge = PHI check: spray log matches the pesticide shop record and the harvest is after the PHI.
 - Every 2 months, 10 AI-picked lots go to the SAU lab (3,000 Tk a sample, by pesticide group; BFSA Lab Repository) ≈ 15,000 Tk a month. Results take 10 days, so they audit the badge.
 - A pyrethroid rapid kit (Bioeasy) is phase 2, once we get a quote.
+## SMS and IVR cost (4 Dec)
+- Bulk SMS: Alpha SMS (sms.net.bd) non-masking 0.40 Tk per SMS (1,500 Tk minimum recharge). BTRC floor price: 0.19 Tk per SMS.
+- Voice/IVR: Teletalk Voice Broadcasting System, 0.72 Tk per minute (20 s minimum), supports keypad input; VAT extra.
+- Pilot estimate: about 2,000 Tk a month (Layer 1 Bangla SMS for 60 farmers, voice calls, spray-log callbacks, receipt SMS).
+- Sources: sms.net.bd/Pricing, teletalk.com.bd/vas/voice-broadcasting-system-vbs
