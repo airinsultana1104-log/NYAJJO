@@ -38,5 +38,6 @@ NYAJJO gives every farmer a fair price before they sell, and a safer chain to th
 - Claude (research and planning)
 - Claude: extracted DAM, BBS and Census PDF data into Excel sheets, found post-harvest loss sources and built the loss table, and turned the DAE pesticide lists into Excel tables. All values checked by the team.
 - Claude: extracted Codex MRLs into an Excel table, entered survey transcripts into the survey sheet, and helped draft the survey questions and project document. All checked by the team.- Claude: extracted Codex MRLs into an Excel table, entered survey transcripts into the survey sheet, and helped draft the survey questions and project document. All checked by the team.
+- Claude helped find pesticide test options and lab fees (BFSA Lab Repository); the team checked them.
 ## License
 MIT

@@ -60,3 +60,13 @@
 - Survey did not show which pesticides farmers use, so no fixed list: the farmer reports the pesticide by voice call, and NYAJJO gives PHI (DAE list) and MRL (Codex) for that pesticide and crop.
 - Codex MRLs collected for 7 common pesticides x 6 crops; potol uses the Codex "fruiting vegetables, cucurbits" group. Chlorpyrifos and carbendazim have no current Codex MRLs. BFSA 2017 still to check.
 - All data files kept outside the repo until Dec 11.
+## Pesticide test plan (4 Dec)
+- Cheap rapid cards (AChE, ~£12.6 ≈ 2,100 Tk/test, SensaFe) catch only organophosphates and carbamates; they miss cypermethrin, lambda-cyhalothrin and emamectin. So the pilot uses no rapid kit.
+- Badge = PHI check: spray log matches the pesticide shop record and the harvest is after the PHI.
+- Every 2 months, 10 AI-picked lots go to the SAU lab (3,000 Tk a sample, by pesticide group; BFSA Lab Repository) ≈ 15,000 Tk a month. Results take 10 days, so they audit the badge.
+- A pyrethroid rapid kit (Bioeasy) is phase 2, once we get a quote.
+## Pesticide test plan (4 Dec)
+- Cheap rapid cards (AChE, ~£12.6 ≈ 2,100 Tk/test, SensaFe) catch only organophosphates and carbamates; they miss cypermethrin, lambda-cyhalothrin and emamectin. So the pilot uses no rapid kit.
+- Badge = PHI check: spray log matches the pesticide shop record and the harvest is after the PHI.
+- Every 2 months, 10 AI-picked lots go to the SAU lab (3,000 Tk a sample, by pesticide group; BFSA Lab Repository) ≈ 15,000 Tk a month. Results take 10 days, so they audit the badge.
+- A pyrethroid rapid kit (Bioeasy) is phase 2, once we get a quote.
