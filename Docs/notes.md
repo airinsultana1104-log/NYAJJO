@@ -60,17 +60,12 @@
 - Survey did not show which pesticides farmers use, so no fixed list: the farmer reports the pesticide by voice call, and NYAJJO gives PHI (DAE list) and MRL (Codex) for that pesticide and crop.
 - Codex MRLs collected for 7 common pesticides x 6 crops; potol uses the Codex "fruiting vegetables, cucurbits" group. Chlorpyrifos and carbendazim have no current Codex MRLs. BFSA 2017 still to check.
 - All data files kept outside the repo until Dec 11.
-## Pesticide test plan (4 Dec)
+## Pesticide test plan (3 Dec)
 - Cheap rapid cards (AChE, ~£12.6 ≈ 2,100 Tk/test, SensaFe) catch only organophosphates and carbamates; they miss cypermethrin, lambda-cyhalothrin and emamectin. So the pilot uses no rapid kit.
 - Badge = PHI check: spray log matches the pesticide shop record and the harvest is after the PHI.
 - Every 2 months, 10 AI-picked lots go to the SAU lab (3,000 Tk a sample, by pesticide group; BFSA Lab Repository) ≈ 15,000 Tk a month. Results take 10 days, so they audit the badge.
 - A pyrethroid rapid kit (Bioeasy) is phase 2, once we get a quote.
-## Pesticide test plan (4 Dec)
-- Cheap rapid cards (AChE, ~£12.6 ≈ 2,100 Tk/test, SensaFe) catch only organophosphates and carbamates; they miss cypermethrin, lambda-cyhalothrin and emamectin. So the pilot uses no rapid kit.
-- Badge = PHI check: spray log matches the pesticide shop record and the harvest is after the PHI.
-- Every 2 months, 10 AI-picked lots go to the SAU lab (3,000 Tk a sample, by pesticide group; BFSA Lab Repository) ≈ 15,000 Tk a month. Results take 10 days, so they audit the badge.
-- A pyrethroid rapid kit (Bioeasy) is phase 2, once we get a quote.
-## SMS and IVR cost (4 Dec)
+## SMS and IVR cost (3 Dec)
 - Bulk SMS: Alpha SMS (sms.net.bd) non-masking 0.40 Tk per SMS (1,500 Tk minimum recharge). BTRC floor price: 0.19 Tk per SMS.
 - Voice/IVR: Teletalk Voice Broadcasting System, 0.72 Tk per minute (20 s minimum), supports keypad input; VAT extra.
 - Pilot estimate: about 2,000 Tk a month (Layer 1 Bangla SMS for 60 farmers, voice calls, spray-log callbacks, receipt SMS).
@@ -82,3 +77,11 @@
 - Closest player: Fashol (hubs in Jashore since 2020), a possible partner.
 - Government prices are not binding: TCB found markets nowhere near DAM's set prices (Dhaka Tribune).
 - Full table: in the pitch deck.
+## Fee check (3 Dec)
+- Chain price: ~31.8 Tk/kg, crop-weighted from DAM Dhaka wholesale (Oct–Nov 2026), minus truck fare and a 3 Tk buyer margin. Shares (potol 40%, chilli 20%, cabbage/cauliflower 40%) are illustrative; cabbage prices are per piece, taken as ~1 kg.
+- Volume: 14 chain farmers × 150 kg × 13 selling days ≈ 27,300 kg a month.
+- Income (farmer 1% + buyer 3%): ~34,750 Tk a month.
+- Costs: hub agent 0.5 Tk/kg, SMS/IVR ~2,000 Tk, lab tests ~15,000 Tk, bKash cash-out fees ~3,210 Tk, damage reserve ~4,340 Tk; total ~38,210 Tk.
+- Result: ~3,500 Tk short a month, covered by the pilot grant. Break-even ~34,300 kg a month = a third farmer group (21 farmers).
+- Truck fare: 5 Tk/kg budgeted; a full Jashore–Dhaka truck costs ~2.6 Tk/kg, ~8 Tk/kg with labour, sacks and brokerage (Prothom Alo, 2026).
+- Not in monthly cost: advance fund (~50,000 Tk), hub cash float, staff, server (pilot grant).

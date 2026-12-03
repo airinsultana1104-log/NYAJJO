@@ -41,5 +41,6 @@ NYAJJO gives every farmer a fair price before they sell, and a safer chain to th
 - Claude helped find pesticide test options and lab fees (BFSA Lab Repository); the team checked them.
 Claude helped find SMS/IVR prices; the team checked the sources and the calculation
 - Claude helped turn our competitor research into a table; the team collected the sources.
+- Claude helped build the fee calculation (formulas, crop-weighted price from our DAM price data) and found the truck-fare source; the team set the inputs and checked the results.
 ## License
 MIT
