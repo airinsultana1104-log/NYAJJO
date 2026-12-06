@@ -1,0 +1,1227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NYAJJO (ন্যায্য) — Interactive UI Prototype | Aethermind 2026</title>
+<style>
+  :root {
+    --primary: #156534;
+    --primary-dark: #0e4624;
+    --primary-light: #e8f5e9;
+    --accent: #d97706;
+    --accent-light: #fef3c7;
+    --bg: #f3f5f4;
+    --surface: #ffffff;
+    --text: #1a241e;
+    --muted: #5a6b60;
+    --border: #dce4de;
+    --danger: #b91c1c;
+    --danger-light: #fee2e2;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Bengali", Arial, sans-serif;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+
+  /* Header & Navigation */
+  header {
+    background: var(--primary-dark);
+    color: #fff;
+    padding: 14px 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.14);
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .brand-logo-wrap {
+    background: #ffffff;
+    padding: 5px 12px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.16);
+  }
+
+  .brand-logo-wrap img {
+    height: 36px;
+    width: auto;
+    display: block;
+  }
+
+  .brand-title h1 {
+    font-size: 17px;
+    letter-spacing: 0.4px;
+    line-height: 1.2;
+  }
+
+  .brand-title span {
+    font-size: 11px;
+    color: #a7f3d0;
+    display: block;
+  }
+
+  .view-tabs {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+
+  .tab-btn {
+    background: rgba(255,255,255,0.12);
+    color: #e2e8f0;
+    border: 1px solid rgba(255,255,255,0.22);
+    padding: 7px 13px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 12.5px;
+    font-weight: 600;
+    transition: all 0.2s;
+  }
+
+  .tab-btn:hover { background: rgba(255,255,255,0.22); }
+  .tab-btn.active { background: #fff; color: var(--primary-dark); border-color: #fff; }
+
+  .mockup-notice {
+    background: var(--accent-light);
+    color: #92400e;
+    text-align: center;
+    padding: 7px 16px;
+    font-size: 12px;
+    font-weight: 500;
+    border-bottom: 1px solid #fde68a;
+  }
+
+  .container {
+    max-width: 1140px;
+    margin: 22px auto;
+    padding: 0 16px;
+  }
+
+  .view-section {
+    display: none;
+    animation: fadeIn 0.22s ease-in-out;
+  }
+
+  .view-section.active { display: block; }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(5px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .section-header {
+    margin-bottom: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .section-header h2 {
+    font-size: 20px;
+    color: var(--primary-dark);
+    margin-bottom: 2px;
+  }
+
+  .section-header p {
+    color: var(--muted);
+    font-size: 13.5px;
+  }
+
+  /* =========================================
+     VIEW 1: FARMER PHONE SIMULATOR (3 SCREENS)
+     ========================================= */
+  .phone-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(295px, 1fr));
+    gap: 22px;
+    align-items: start;
+  }
+
+  .feature-phone {
+    background: #1f2937;
+    border-radius: 34px;
+    padding: 16px 15px 22px;
+    box-shadow: 0 14px 30px rgba(0,0,0,0.18), inset 0 0 0 3px #374151;
+    max-width: 315px;
+    margin: 0 auto;
+    color: #fff;
+  }
+
+  .speaker {
+    width: 50px;
+    height: 5px;
+    background: #4b5563;
+    border-radius: 4px;
+    margin: 0 auto 12px;
+  }
+
+  .phone-screen {
+    background: #e5ece7;
+    color: #111827;
+    border-radius: 12px;
+    padding: 11px;
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border: 3px solid #111827;
+  }
+
+  .status-bar {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10.5px;
+    font-weight: 700;
+    color: #374151;
+    border-bottom: 1px solid #cbd5e1;
+    padding-bottom: 4px;
+    margin-bottom: 8px;
+  }
+
+  .sms-bubble {
+    background: #ffffff;
+    border-left: 4px solid var(--primary);
+    padding: 9px 10px;
+    border-radius: 8px;
+    font-size: 12.5px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+    margin-bottom: 8px;
+  }
+
+  .sms-sender {
+    font-size: 10.5px;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 4px;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .conf-badge {
+    display: inline-block;
+    background: var(--primary-light);
+    color: var(--primary-dark);
+    font-size: 10.5px;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 10px;
+    margin-top: 6px;
+  }
+
+  .ivr-box {
+    background: #0f172a;
+    color: #f8fafc;
+    border-radius: 10px;
+    padding: 11px;
+    text-align: center;
+  }
+
+  .ivr-box .caller {
+    font-size: 14px;
+    font-weight: 700;
+    color: #34d399;
+    margin-bottom: 2px;
+  }
+
+  .ivr-prompt {
+    background: rgba(255,255,255,0.1);
+    padding: 7px 8px;
+    border-radius: 6px;
+    font-size: 12px;
+    margin-top: 8px;
+    text-align: left;
+  }
+
+  .softkeys {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    font-weight: 700;
+    color: #1f2937;
+    padding-top: 7px;
+    border-top: 1px solid #cbd5e1;
+  }
+
+  .keypad {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 7px;
+    margin-top: 12px;
+  }
+
+  .key {
+    background: #374151;
+    color: #f3f4f6;
+    text-align: center;
+    padding: 6px 0;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    box-shadow: 0 2px 0 #111827;
+    cursor: pointer;
+    border: none;
+    transition: transform 0.08s, background 0.15s;
+  }
+
+  .key:hover { background: #4b5563; }
+  .key:active { transform: translateY(2px); }
+  .key.highlight-key { background: #156534; box-shadow: 0 2px 0 #092c16; }
+
+  .key span {
+    display: block;
+    font-size: 8px;
+    color: #9ca3af;
+    font-weight: 400;
+  }
+
+  .phone-caption {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--primary-dark);
+  }
+
+  .phone-subcaption {
+    text-align: center;
+    font-size: 11.5px;
+    color: var(--muted);
+  }
+
+  /* =========================================
+     VIEW 2 & 3: WEB DASHBOARDS & TABLES
+     ========================================= */
+  .kpi-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 14px;
+    margin-bottom: 20px;
+  }
+
+  .kpi-card {
+    background: var(--surface);
+    padding: 14px 16px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+  }
+
+  .kpi-label {
+    font-size: 11.5px;
+    color: var(--muted);
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+
+  .kpi-val {
+    font-size: 21px;
+    font-weight: 800;
+    color: var(--primary-dark);
+    margin: 3px 0;
+  }
+
+  .kpi-sub {
+    font-size: 12px;
+    color: var(--primary);
+  }
+
+  .web-grid {
+    display: grid;
+    grid-template-columns: 1.55fr 1fr;
+    gap: 18px;
+  }
+
+  .two-col-equal {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+  }
+
+  @media (max-width: 850px) {
+    .web-grid, .two-col-equal { grid-template-columns: 1fr; }
+  }
+
+  .card {
+    background: var(--surface);
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    padding: 16px 18px;
+    margin-bottom: 18px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+  }
+
+  .card h3 {
+    font-size: 15.5px;
+    color: var(--primary-dark);
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12.5px;
+  }
+
+  th, td {
+    text-align: left;
+    padding: 9px 8px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+
+  th {
+    background: #f8faf8;
+    color: var(--muted);
+    font-weight: 700;
+    font-size: 11.5px;
+  }
+
+  .badge {
+    padding: 3px 8px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: 700;
+    display: inline-block;
+  }
+
+  .badge-green { background: var(--primary-light); color: var(--primary-dark); }
+  .badge-amber { background: var(--accent-light); color: #92400e; }
+  .badge-red { background: var(--danger-light); color: var(--danger); }
+  .badge-blue { background: #e0f2fe; color: #075985; }
+
+  .action-btn {
+    background: var(--primary);
+    color: #fff;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 11.5px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .action-btn:hover { background: var(--primary-dark); }
+
+  .price-compare-box {
+    background: #f8faf8;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 11px 12px;
+    margin-bottom: 10px;
+  }
+
+  .price-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12.5px;
+    margin-bottom: 4px;
+  }
+
+  /* Flow Steps Bar */
+  .flow-bar {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 8px;
+    margin-bottom: 18px;
+  }
+
+  .flow-step {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--primary);
+    border-radius: 8px;
+    padding: 9px 11px;
+    font-size: 12px;
+  }
+
+  .flow-step strong {
+    display: block;
+    color: var(--primary-dark);
+    font-size: 12.5px;
+  }
+
+  /* =========================================
+     VIEW 3: DHAKA BUYER DUAL-CHANNEL VIEW
+     ========================================= */
+  .form-group {
+    margin-bottom: 10px;
+  }
+
+  .form-group label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--muted);
+    margin-bottom: 3px;
+  }
+
+  .form-control {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    font-size: 13px;
+    background: #fff;
+  }
+
+  .sms-log-card {
+    background: #0f172a;
+    color: #f8fafc;
+    border-radius: 12px;
+    padding: 14px;
+    font-size: 12.5px;
+  }
+
+  .sms-msg-in {
+    background: #1e293b;
+    padding: 9px 11px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    border-left: 3px solid #38bdf8;
+  }
+
+  .sms-msg-out {
+    background: #064e3b;
+    padding: 9px 11px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    border-right: 3px solid #34d399;
+    text-align: right;
+  }
+
+  /* =========================================
+     VIEW 4: CONSUMER QR SCAN PAGE
+     ========================================= */
+  .qr-wrapper {
+    max-width: 440px;
+    margin: 0 auto;
+    background: var(--surface);
+    border-radius: 20px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+    box-shadow: 0 12px 28px rgba(0,0,0,0.08);
+  }
+
+  .qr-hero {
+    background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .phi-seal {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #fff;
+    color: var(--primary-dark);
+    font-weight: 800;
+    font-size: 12.5px;
+    padding: 6px 14px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  }
+
+  .qr-hero h3 { font-size: 19px; margin-bottom: 2px; }
+  .qr-hero p { font-size: 12px; color: #d1fae5; }
+
+  .qr-body { padding: 18px 20px; }
+
+  .info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+
+  .info-item {
+    background: #f8faf8;
+    padding: 9px 10px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+  }
+
+  .info-item small {
+    display: block;
+    font-size: 10.5px;
+    color: var(--muted);
+  }
+
+  .info-item strong {
+    font-size: 13px;
+    color: var(--text);
+  }
+
+  .timeline {
+    border-left: 2px solid var(--primary);
+    margin-left: 8px;
+    padding-left: 15px;
+    margin-bottom: 16px;
+  }
+
+  .t-step {
+    position: relative;
+    margin-bottom: 12px;
+  }
+
+  .t-step::before {
+    content: "";
+    width: 10px;
+    height: 10px;
+    background: var(--primary);
+    border-radius: 50%;
+    position: absolute;
+    left: -21px;
+    top: 4px;
+  }
+
+  .t-step h4 { font-size: 13px; color: var(--primary-dark); }
+  .t-step p { font-size: 11.5px; color: var(--muted); }
+
+  .hash-box {
+    background: #0f172a;
+    color: #94a3b8;
+    padding: 11px 12px;
+    border-radius: 10px;
+    font-size: 11px;
+  }
+
+  .hash-box strong {
+    color: #34d399;
+    display: block;
+    margin-bottom: 3px;
+  }
+
+  .hash-code {
+    font-family: monospace;
+    color: #e2e8f0;
+    word-break: break-all;
+    font-size: 10.5px;
+  }
+
+  /* =========================================
+     FIXED BOTTOM-RIGHT WATERMARK (GEMINI)
+     ========================================= */
+  .watermark {
+    position: fixed;
+    bottom: 14px;
+    right: 16px;
+    background: rgba(14, 70, 36, 0.94);
+    color: #ffffff;
+    padding: 7px 14px;
+    border-radius: 8px;
+    font-size: 11.5px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.22);
+    z-index: 9999;
+    pointer-events: none;
+    border: 1px solid rgba(255,255,255,0.22);
+    text-align: right;
+    line-height: 1.35;
+  }
+
+  .watermark span {
+    display: block;
+    font-size: 10px;
+    font-weight: 400;
+    color: #a7f3d0;
+  }
+</style>
+</head>
+<body>
+
+  <header>
+    <div class="brand">
+      <div class="brand-logo-wrap">
+        <img src="data:image/png;base64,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" alt="NYAJJO — Fair Price, Field to Market">
+      </div>
+      <div class="brand-title">
+        <h1>NYAJJO (ন্যায্য)</h1>
+        <span>AI Fair-Price &amp; Safe-Produce Platform • Jhikargacha Pilot</span>
+      </div>
+    </div>
+
+    <nav class="view-tabs">
+      <button class="tab-btn active" onclick="switchView('farmer', this)">📱 1. Farmer Phone Simulator</button>
+      <button class="tab-btn" onclick="switchView('hub', this)">💻 2. Hub Agent Dashboard</button>
+      <button class="tab-btn" onclick="switchView('buyer', this)">🛒 3. Dhaka Buyer (SMS / Web)</button>
+      <button class="tab-btn" onclick="switchView('qr', this)">🔍 4. Consumer QR Page</button>
+    </nav>
+  </header>
+
+  <div class="mockup-notice">
+    <strong>Aethermind 2026 Round 1 Static UI Prototype:</strong> Interactive frontend wireframe demonstrating all 4 core user flows (Backend, database &amp; LightGBM AI engines connect Dec 11–20).
+  </div>
+
+  <div class="container">
+
+    <!-- =================================================
+         1. FARMER PHONE SIMULATOR (3 INTERACTIVE PHONES)
+         ================================================= -->
+    <section id="view-farmer" class="view-section active">
+      <div class="section-header">
+        <div>
+          <h2>1. Farmer Phone Simulator (Basic Feature Phone — SMS &amp; Keypad IVR)</h2>
+          <p>Click keypad keys on Phones 1B &amp; 1C to test interactive SMS acceptance ("1") and IVR pesticide logging.</p>
+        </div>
+      </div>
+
+      <div class="phone-grid">
+        <!-- Phone 1A: Morning Market Price SMS (One Number Per Market) -->
+        <div>
+          <div class="feature-phone">
+            <div class="speaker"></div>
+            <div class="phone-screen">
+              <div>
+                <div class="status-bar">
+                  <span>Grameenphone</span>
+                  <span>07:35 AM</span>
+                </div>
+                <div class="sms-bubble">
+                  <div class="sms-sender">
+                    <span>NYAJJO (ন্যায্য)</span>
+                    <span>Layer 1</span>
+                  </div>
+                  <p style="font-weight:700; margin-bottom:5px;">আজকের বাজার দর (ভ্যান ভাড়া বাদে):</p>
+                  <p>🟢 ঝিকরগাছা হাট: <strong>২৭ টাকা/কেজি</strong><br>
+                     🟢 চৌগাছা বাজার: <strong>৩০ টাকা/কেজি</strong></p>
+                  <p style="margin-top:6px; color:#156534; font-weight:600;">পরামর্শ: আজ চৌগাছায় বেচলে কেজিতে ৩ টাকা বেশি পাবেন।</p>
+                  <span class="conf-badge">🟢 দাম প্রায় নিশ্চিত</span>
+                </div>
+              </div>
+              <div class="softkeys">
+                <span>Options</span>
+                <span>Listen (IVR)</span>
+                <span>Back</span>
+              </div>
+            </div>
+            <div class="keypad">
+              <button class="key">1<span>.,!</span></button>
+              <button class="key">2<span>ABC</span></button>
+              <button class="key">3<span>DEF</span></button>
+              <button class="key">4<span>GHI</span></button>
+              <button class="key">5<span>JKL</span></button>
+              <button class="key">6<span>MNO</span></button>
+              <button class="key">7<span>PQRS</span></button>
+              <button class="key">8<span>TUV</span></button>
+              <button class="key">9<span>WXYZ</span></button>
+              <button class="key">*<span>+</span></button>
+              <button class="key">0<span>_</span></button>
+              <button class="key">#<span>⇧</span></button>
+            </div>
+          </div>
+          <div class="phone-caption">1A. Morning Price SMS</div>
+          <div class="phone-subcaption">One exact number per market after transport cost</div>
+        </div>
+
+        <!-- Phone 1B: Dhaka Order SMS + Key 1 to Accept -->
+        <div>
+          <div class="feature-phone">
+            <div class="speaker"></div>
+            <div class="phone-screen">
+              <div>
+                <div class="status-bar">
+                  <span>Robi</span>
+                  <span>11:40 AM</span>
+                </div>
+                <div class="sms-bubble">
+                  <div class="sms-sender">
+                    <span>NYAJJO ORDER</span>
+                    <span>Layer 2</span>
+                  </div>
+                  <p><strong>ঢাকা অর্ডার (কারওয়ান বাজার):</strong><br>
+                  পটল ১৫০ কেজি @ <strong>৩০ টাকা/কেজি</strong> (ট্রাক ভাড়া আলাদা)।<br>
+                  স্থানীয় দর: ২৭ টাকা।</p>
+                  <p style="margin-top:5px; font-weight:700; color:#b45309;">হ্যাঁ বলতে কিবোর্ডে <span style="background:#fef3c7; padding:1px 5px; border-radius:4px;">1</span> চাপুন (১২টার আগে)।</p>
+                </div>
+                <div id="order-reply-box" class="sms-bubble" style="border-left-color:#156534; background:#f0fdf4; display:none;">
+                  <div class="sms-sender">
+                    <span>✓ অর্ডার নিশ্চিত (Locked)</span>
+                    <span>11:42 AM</span>
+                  </div>
+                  <p>আপনার ১৫০ কেজি পটল <strong>৩০ টাকা/কেজি</strong> দরে লক হয়েছে। সন্ধ্যায় ঝিকরগাছা হাবে আনুন; ৭০% নগদ (৩,০৮৭ টাকা) সাথে সাথে পাবেন।</p>
+                </div>
+              </div>
+              <div class="softkeys">
+                <span>Options</span>
+                <span style="color:#156534;">Press "1" to Accept</span>
+                <span>Back</span>
+              </div>
+            </div>
+            <div class="keypad">
+              <button class="key highlight-key" onclick="acceptDhakaOrder()">1<span>Accept</span></button>
+              <button class="key">2<span>ABC</span></button>
+              <button class="key">3<span>DEF</span></button>
+              <button class="key">4<span>GHI</span></button>
+              <button class="key">5<span>JKL</span></button>
+              <button class="key">6<span>MNO</span></button>
+              <button class="key">7<span>PQRS</span></button>
+              <button class="key">8<span>TUV</span></button>
+              <button class="key">9<span>WXYZ</span></button>
+              <button class="key">*<span>+</span></button>
+              <button class="key" onclick="resetDhakaOrder()">0<span>Reset</span></button>
+              <button class="key">#<span>⇧</span></button>
+            </div>
+          </div>
+          <div class="phone-caption">1B. Dhaka Order SMS + Key "1" to Accept</div>
+          <div class="phone-subcaption">Click key <strong>1</strong> on the phone keypad above to simulate reply</div>
+        </div>
+
+        <!-- Phone 1C: Keypad Spray Log + Safe Harvest Date SMS -->
+        <div>
+          <div class="feature-phone">
+            <div class="speaker"></div>
+            <div class="phone-screen">
+              <div>
+                <div class="status-bar">
+                  <span>Banglalink</span>
+                  <span>08:10 PM</span>
+                </div>
+                <div class="ivr-box">
+                  <div class="caller">📞 NYAJJO কলব্যাক (IVR)</div>
+                  <div style="font-size:10.5px; color:#94a3b8;">মিসড কলের পর স্বয়ংক্রিয় কল • 00:18</div>
+                  <div class="ivr-prompt" id="ivr-step-text">
+                    "ফসল: পটলের জন্য <strong>1</strong> চাপুন।<br>
+                    কীটনাশক: সাইপারমেথ্রিন-এর জন্য <strong>2</strong> চাপুন।"
+                  </div>
+                </div>
+                <div id="phi-sms-box" class="sms-bubble" style="margin-top:8px;">
+                  <div class="sms-sender">
+                    <span>PHI নিরাপদ ফসল SMS</span>
+                    <span>Verified</span>
+                  </div>
+                  <p>তথ্য গৃহীত (দোকান রশিদ #JS-04 মিলেছে)। নিরাপদ অপেক্ষার সময় (PHI): ৫ দিন। <strong>১২ ডিসেম্বরের পর ফসল তুলুন।</strong></p>
+                </div>
+              </div>
+              <div class="softkeys">
+                <span>Keypad</span>
+                <span style="color:#156534;">Press "2" to Log</span>
+                <span style="color:#b91c1c;">End</span>
+              </div>
+            </div>
+            <div class="keypad">
+              <button class="key">1<span>Potol</span></button>
+              <button class="key highlight-key" onclick="logSprayIvr()">2<span>Cyper.</span></button>
+              <button class="key">3<span>DEF</span></button>
+              <button class="key">4<span>GHI</span></button>
+              <button class="key">5<span>JKL</span></button>
+              <button class="key">6<span>MNO</span></button>
+              <button class="key">7<span>PQRS</span></button>
+              <button class="key">8<span>TUV</span></button>
+              <button class="key">9<span>Other</span></button>
+              <button class="key">*<span>+</span></button>
+              <button class="key">0<span>_</span></button>
+              <button class="key">#<span>⇧</span></button>
+            </div>
+          </div>
+          <div class="phone-caption">1C. Keypad Spray Log + Safe Harvest SMS</div>
+          <div class="phone-subcaption">Click key <strong>2</strong> to simulate keypad spray entry</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================
+         2. HUB AGENT WEB DASHBOARD
+         ================================================= -->
+    <section id="view-hub" class="view-section">
+      <div class="section-header">
+        <div>
+          <h2>2. Hub Agent Web Dashboard — Jhikargacha Cooperative Arat</h2>
+          <p>Evening lot flow, digital weight slip issuance, PHI &amp; pesticide-shop cross-check, AI lab-sample selection, and 70% cash float payout.</p>
+        </div>
+      </div>
+
+      <!-- Lot Flow Pipeline -->
+      <div class="flow-bar">
+        <div class="flow-step"><strong>Step 1: Morning Offer</strong>900 kg requested by Dhaka buyers</div>
+        <div class="flow-step"><strong>Step 2: Noon Lock</strong>6 farmers accepted by 12:00 PM</div>
+        <div class="flow-step"><strong>Step 3: Hub Weighing</strong>Digital scale + SMS weight slip</div>
+        <div class="flow-step"><strong>Step 4: PHI &amp; Lab Pick</strong>Shop log check + AI risk score</div>
+        <div class="flow-step"><strong>Step 5: 70% Cash Paid</strong>20,000 Tk hub float • Night truck</div>
+      </div>
+
+      <div class="kpi-row">
+        <div class="kpi-card">
+          <div class="kpi-label">Tonight's Chain Load</div>
+          <div class="kpi-val">900 kg</div>
+          <div class="kpi-sub">6 Farmer Lots • Truck #JSR-11-4820</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">70% Cash Float Paid</div>
+          <div class="kpi-val">19,865 Tk</div>
+          <div class="kpi-sub">Refilled from Escrow • 0 Tk bKash fee</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">PHI Kept Badge Rate</div>
+          <div class="kpi-val">5 / 6 Lots</div>
+          <div class="kpi-sub">1 Lot Flagged for SAU Lab Audit</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Hub Agent Fee (0.5 Tk/kg)</div>
+          <div class="kpi-val">450 Tk</div>
+          <div class="kpi-sub">Tonight's earned hub fee</div>
+        </div>
+      </div>
+
+      <div class="web-grid">
+        <div>
+          <div class="card">
+            <h3>
+              <span>📦 Active Lot Flow, Weight Slips, PHI Check &amp; 70% Payout</span>
+              <span class="badge badge-green">Evening Hub Shift</span>
+            </h3>
+            <table>
+              <thead>
+                <tr>
+                  <th>Lot ID &amp; Crop</th>
+                  <th>Farmer</th>
+                  <th>Weight Slip</th>
+                  <th>PHI &amp; Shop Check</th>
+                  <th>AI Lab Pick</th>
+                  <th>70% Payout</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>#JK-104</strong><br><small>Potol</small></td>
+                  <td>Md. Abdur Rahim<br><small>Gadkhali</small></td>
+                  <td><strong>150.0 kg</strong><br><span class="badge badge-blue">SMS Slip #9921</span></td>
+                  <td><span class="badge badge-green">✓ PHI Kept (6d/5d)</span><br><small>Shop #JS-04 Matched</small></td>
+                  <td>Low Risk (0.12)<br><small>Not picked</small></td>
+                  <td><strong>3,087 Tk</strong><br><span class="badge badge-green">✓ 70% Cash Paid</span></td>
+                </tr>
+                <tr>
+                  <td><strong>#JK-105</strong><br><small>Green Chilli</small></td>
+                  <td>Sultan Mahmud<br><small>Panisara</small></td>
+                  <td><strong>120.0 kg</strong><br><span class="badge badge-blue">SMS Slip #9922</span></td>
+                  <td><span class="badge badge-green">✓ PHI Kept (8d/7d)</span><br><small>Shop #JS-02 Matched</small></td>
+                  <td>Low Risk (0.18)<br><small>Random Audit Pick</small></td>
+                  <td><strong>6,552 Tk</strong><br><span class="badge badge-green">✓ 70% bKash Sent</span></td>
+                </tr>
+                <tr>
+                  <td><strong>#JK-106</strong><br><small>Cauliflower</small></td>
+                  <td>Kamrul Hasan<br><small>Navaron</small></td>
+                  <td><strong>240.0 kg</strong><br><span class="badge badge-blue">SMS Slip #9923</span></td>
+                  <td><span class="badge badge-amber">⚠ Shop Mismatch</span><br><small>No shop receipt found</small></td>
+                  <td><span class="badge badge-red">High Risk (0.84)</span><br><small><strong>Sent to SAU Lab</strong></small></td>
+                  <td><strong>3,696 Tk</strong><br><span class="badge badge-green">✓ 70% Cash Paid</span><br><small style="color:#b91c1c;">No PHI Badge</small></td>
+                </tr>
+                <tr>
+                  <td><strong>#JK-107</strong><br><small>Potol</small></td>
+                  <td>Rafiqul Islam<br><small>Bankra</small></td>
+                  <td><strong>210.0 kg</strong><br><span class="badge badge-blue">SMS Slip #9924</span></td>
+                  <td><span class="badge badge-green">✓ PHI Kept (5d/5d)</span><br><small>Shop #JS-04 Matched</small></td>
+                  <td>Low Risk (0.15)<br><small>Not picked</small></td>
+                  <td><strong>4,322 Tk</strong><br><span class="badge badge-green">✓ 70% Cash Paid</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div>
+          <div class="card">
+            <h3><span>🧪 AI Lab-Sample Selection (SAU Bi-Monthly Batch)</span></h3>
+            <p style="font-size:12px; color:var(--muted); margin-bottom:10px;">Every 2 months, Sher-e-Bangla Agricultural University (SAU) tests 10 lots (3,000 Tk/sample): mostly high AI risk scores + random checks.</p>
+            <div class="price-compare-box">
+              <div class="price-row"><strong>Sample #SAU-07 (Lot #JK-106)</strong> <span class="badge badge-red">AI Risk Pick</span></div>
+              <div style="font-size:12px; color:var(--text);">Reason: IVR spray log did not match partner shop sales record. Sealed &amp; photographed at hub (Seal #LAB-41).</div>
+            </div>
+            <div class="price-compare-box">
+              <div class="price-row"><strong>Sample #SAU-08 (Lot #JK-105)</strong> <span class="badge badge-blue">Random Audit</span></div>
+              <div style="font-size:12px; color:var(--text);">Reason: Random audit check on PHI-verified Green Chilli lot (Seal #LAB-42).</div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3><span>🧾 Digital Weight Slip &amp; 70% Cash Breakdown</span></h3>
+            <div class="price-row"><span>Lot #JK-104 (Md. Abdur Rahim):</span> <strong>150.0 kg Potol</strong></div>
+            <div class="price-row"><span>Locked Dhaka Offer:</span> <span>30.00 Tk/kg</span></div>
+            <div class="price-row"><span>Less 2% Farmer NYAJJO Fee:</span> <span style="color:#b91c1c;">-0.60 Tk/kg</span></div>
+            <div class="price-row" style="border-top:1px dashed var(--border); padding-top:4px;"><strong>Net Farmer Total (100%):</strong> <strong>4,410 Tk (29.40/kg)</strong></div>
+            <div class="price-row" style="color:var(--primary); font-weight:700;"><span>Paid at Hub Handover (70%):</span> <span>3,087 Tk (Cash)</span></div>
+            <div class="price-row" style="color:var(--muted); font-size:12px;"><span>Held in Escrow (30%):</span> <span>1,323 Tk (Next AM)</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================
+         3. DHAKA BUYER PORTAL (SMS/CALL OR WEB APP — BOTH LOGGED)
+         ================================================= -->
+    <section id="view-buyer" class="view-section">
+      <div class="section-header">
+        <div>
+          <h2>3. Dhaka Buyer Portal — Dual-Channel Ordering (Web App OR SMS/Call)</h2>
+          <p>Karwan Bazar aratdars, paikars, and supershops can place morning offers via Web App OR by replying to SMS/Call — both sync into the exact same escrow ledger.</p>
+        </div>
+      </div>
+
+      <div class="two-col-equal">
+        <!-- Channel A: Web App Order Form -->
+        <div class="card">
+          <h3>
+            <span>💻 Channel A: Dhaka Buyer Web App</span>
+            <span class="badge badge-blue">Web Interface</span>
+          </h3>
+          <p style="font-size:12px; color:var(--muted); margin-bottom:12px;">Available Supply Calendar in Jhikargacha for tonight's truck: <strong>620 kg Potol</strong>, <strong>180 kg Green Chilli</strong>, <strong>300 kg Cauliflower</strong>.</p>
+
+          <div class="form-group">
+            <label>Buyer Business Name</label>
+            <input type="text" class="form-control" value="Bismillah Banijjaloy (Karwan Bazar Arat #14)">
+          </div>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
+            <div class="form-group">
+              <label>Select Crop</label>
+              <select id="buyer-crop" class="form-control">
+                <option value="Potol (Pointed Gourd)">Potol (Pointed Gourd)</option>
+                <option value="Green Chilli">Green Chilli</option>
+                <option value="Cauliflower">Cauliflower</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Quantity (kg)</label>
+              <input id="buyer-qty" type="number" class="form-control" value="200">
+            </div>
+          </div>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
+            <div class="form-group">
+              <label>Morning Offer Price (Tk/kg)</label>
+              <input id="buyer-price" type="number" class="form-control" value="30">
+            </div>
+            <div class="form-group">
+              <label>Night Truck Fare (Separate Line)</label>
+              <input type="text" class="form-control" value="5.00 Tk/kg (Jashore → Dhaka)" readonly style="background:#f8faf8;">
+            </div>
+          </div>
+          <button class="action-btn" style="width:100%; padding:9px; font-size:13px;" onclick="addWebBuyerOrder()">Submit Web Offer &amp; Lock in Escrow</button>
+        </div>
+
+        <!-- Channel B: Buyer SMS / Call Simulator -->
+        <div class="card">
+          <h3>
+            <span>📱 Channel B: Buyer Phone (SMS / Voice Call)</span>
+            <span class="badge badge-amber">Phone Sync</span>
+          </h3>
+          <p style="font-size:12px; color:var(--muted); margin-bottom:10px;">Busy Karwan Bazar aratdars who prefer phone replies simply answer the morning SMS/call; NYAJJO logs it automatically.</p>
+
+          <div class="sms-log-card">
+            <div class="sms-msg-in">
+              <div style="font-size:10.5px; color:#38bdf8; font-weight:700;">NYAJJO → Mayer Doa Arat (08:30 AM)</div>
+              "ঝিকরগাছায় আজ ৬২০ কেজি পটল ও ১৮০ কেজি কাঁচামরিচ আছে। আজকের দর দিতে রিপ্লাই করুন (যেমন: POTOL 300 30)।"
+            </div>
+            <div class="sms-msg-out">
+              <div style="font-size:10.5px; color:#6ee7b7; font-weight:700;">Mayer Doa Arat → NYAJJO (08:42 AM)</div>
+              "POTOL 340 30"
+            </div>
+            <div class="sms-msg-in" style="margin-bottom:0;">
+              <div style="font-size:10.5px; color:#38bdf8; font-weight:700;">NYAJJO System Auto-Logged (08:43 AM)</div>
+              "✓ লগ সম্পন্ন: ৩৪০ কেজি পটল @ ৩০ টাকা/কেজি (+৫ টাকা ট্রাক ভাড়া)। দুপুর ১২টায় কৃষকের সম্মতি জানানো হবে।"
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Unified System Log Table -->
+      <div class="card">
+        <h3>
+          <span>📋 Unified System Order &amp; Escrow Ledger (Web + Phone Combined)</span>
+          <span class="badge badge-green">Real-Time Sync</span>
+        </h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Order ID</th>
+              <th>Dhaka Buyer</th>
+              <th>Input Channel</th>
+              <th>Crop &amp; Qty</th>
+              <th>Offer + Truck Fare</th>
+              <th>Escrow &amp; Payment Terms</th>
+            </tr>
+          </thead>
+          <tbody id="unified-buyer-table">
+            <tr>
+              <td><strong>#ORD-501</strong></td>
+              <td>Bismillah Banijjaloy<br><small>Karwan Bazar Arat</small></td>
+              <td><span class="badge badge-blue">💻 Web App</span></td>
+              <td>Potol — 200 kg</td>
+              <td>30.00 Tk + 5.00 Tk fare</td>
+              <td><span class="badge badge-green">Pay-First Escrow Locked</span></td>
+            </tr>
+            <tr>
+              <td><strong>#ORD-502</strong></td>
+              <td>Mayer Doa Arat<br><small>Karwan Bazar Paikar</small></td>
+              <td><span class="badge badge-amber">📱 SMS Reply</span></td>
+              <td>Potol — 340 kg</td>
+              <td>30.00 Tk + 5.00 Tk fare</td>
+              <td><span class="badge badge-green">Repeat Buyer (24h Post-QR)</span></td>
+            </tr>
+            <tr>
+              <td><strong>#ORD-503</strong></td>
+              <td>GreenBasket Supershop<br><small>Dhaka Bulk Buyer</small></td>
+              <td><span class="badge badge-blue">📞 Call → Logged</span></td>
+              <td>Green Chilli — 120 kg</td>
+              <td>80.00 Tk + 5.00 Tk fare</td>
+              <td><span class="badge badge-green">Pay-First Escrow Locked</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- =================================================
+         4. CONSUMER QR PAGE (ORIGIN, "PHI KEPT", AUDIT LOG)
+         ================================================= -->
+    <section id="view-qr" class="view-section">
+      <div class="section-header" style="justify-content:center; text-align:center;">
+        <div>
+          <h2>4. Consumer QR Traceability Page</h2>
+          <p>Displayed when a shopper or supershop buyer scans the numbered seal QR tag on a NYAJJO crate.</p>
+        </div>
+      </div>
+
+      <div class="qr-wrapper">
+        <div class="qr-hero">
+          <div class="phi-seal">✅ PHI KEPT • নিরাপদ অপেক্ষা মানা হয়েছে</div>
+          <h3>Fresh Potol (পটল) — Lot #JK-104</h3>
+          <p>Crate Seal #NYJ-88412 • Verified Fair-Price Chain</p>
+        </div>
+
+        <div class="qr-body">
+          <div class="info-grid">
+            <div class="info-item">
+              <small>Origin &amp; Farmer</small>
+              <strong>Md. Abdur Rahim</strong>
+              <span style="font-size:11px; color:var(--muted); display:block;">Gadkhali, Jhikargacha, Jashore</span>
+            </div>
+            <div class="info-item">
+              <small>Harvest &amp; Hub Seal</small>
+              <strong>12 Dec 2026, 06:15 PM</strong>
+              <span style="font-size:11px; color:var(--muted); display:block;">50.0 kg Crate • Seal #NYJ-88412</span>
+            </div>
+            <div class="info-item">
+              <small>Pesticide &amp; Shop Check</small>
+              <strong>Cypermethrin (DAE Reg.)</strong>
+              <span style="font-size:11px; color:var(--primary); display:block;">Matched Shop #JS-04 Receipt</span>
+            </div>
+            <div class="info-item">
+              <small>Pre-Harvest Interval (PHI)</small>
+              <strong>6 Days Waited (Req: 5d)</strong>
+              <span style="font-size:11px; color:var(--primary); display:block;">Codex MRL Standard Met</span>
+            </div>
+          </div>
+
+          <h4 style="font-size:13px; color:var(--primary-dark); margin-bottom:10px;">Verified Farm-to-Shelf Audit Trail</h4>
+          <div class="timeline">
+            <div class="t-step">
+              <h4>06 Dec 2026 — Keypad Spray Log &amp; Shop Check</h4>
+              <p>Farmer logged spray via IVR; cross-checked with Jhikargacha partner pesticide shop sales log.</p>
+            </div>
+            <div class="t-step">
+              <h4>12 Dec 2026, 06:15 PM — Hub Weighing &amp; Fair Payout</h4>
+              <p>Weighed on digital scale (SMS Slip #9921). Farmer received 70% instant fair payout (29.40 Tk/kg net). Crate sealed.</p>
+            </div>
+            <div class="t-step">
+              <h4>13 Dec 2026, 04:40 AM — Karwan Bazar Arrival Scan</h4>
+              <p>Seal #NYJ-88412 scanned intact at Dhaka receiving point; remaining 30% escrow released to farmer.</p>
+            </div>
+            <div class="t-step">
+              <h4>Lab Audit Policy (SAU)</h4>
+              <p>Audited every 2 months by Sher-e-Bangla Agricultural University (SAU) lab (AI risk-selected &amp; random lots). <em>Label states "PHI kept", never "Organic".</em></p>
+            </div>
+          </div>
+
+          <div class="hash-box">
+            <strong>🔒 Tamper-Evident Hash-Chained Audit Log</strong>
+            <div class="hash-code">
+              Prev Entry Hash: 0000a8f4c91e3b20...72b1<br>
+              Curr Entry Hash: 9f4d2e81b0c3a7e5612d49f083c1a2b4e7f9012c
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Fixed Bottom-Right Watermark -->
+  <div class="watermark">
+    UI Mockup Generated with Google Gemini
+    <span>NYAJJO (ন্যায্য) • Aethermind 2026 Round 1 Prototype</span>
+  </div>
+
+  <script>
+    function switchView(viewName, btnElement) {
+      document.querySelectorAll('.view-section').forEach(sec => sec.classList.remove('active'));
+      document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+      document.getElementById('view-' + viewName).classList.add('active');
+      if (btnElement) btnElement.classList.add('active');
+    }
+
+    function acceptDhakaOrder() {
+      document.getElementById('order-reply-box').style.display = 'block';
+    }
+
+    function resetDhakaOrder() {
+      document.getElementById('order-reply-box').style.display = 'none';
+    }
+
+    function logSprayIvr() {
+      document.getElementById('ivr-step-text').innerHTML =
+        '✓ <strong>লগ সম্পন্ন:</strong> পটল (1) + সাইপারমেথ্রিন (2) রেকর্ড হয়েছে। ধন্যবাদ!';
+      document.getElementById('phi-sms-box').style.borderLeftColor = '#d97706';
+    }
+
+    function addWebBuyerOrder() {
+      const crop = document.getElementById('buyer-crop').value;
+      const qty = document.getElementById('buyer-qty').value || 200;
+      const price = document.getElementById('buyer-price').value || 30;
+      const tbody = document.getElementById('unified-buyer-table');
+      const row = document.createElement('tr');
+      row.style.background = '#f0fdf4';
+      row.innerHTML = `
+        <td><strong>#ORD-504</strong></td>
+        <td>Bismillah Banijjaloy<br><small>Karwan Bazar Arat</small></td>
+        <td><span class="badge badge-blue">💻 Web App (New)</span></td>
+        <td>${crop} — ${qty} kg</td>
+        <td>${Number(price).toFixed(2)} Tk + 5.00 Tk fare</td>
+        <td><span class="badge badge-green">Pay-First Escrow Locked</span></td>
+      `;
+      tbody.prepend(row);
+    }
+  </script>
+
+</body>
+</html>
