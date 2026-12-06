@@ -85,3 +85,5 @@
 - Result: ~3,500 Tk short a month, covered by the pilot grant. Break-even ~34,300 kg a month = a third farmer group (21 farmers).
 - Truck fare: 5 Tk/kg budgeted; a full Jashore–Dhaka truck costs ~2.6 Tk/kg, ~8 Tk/kg with labour, sacks and brokerage (Prothom Alo, 2026).
 - Not in monthly cost: advance fund (~50,000 Tk), hub cash float, staff, server (pilot grant).
+## Fee update (5 Dec)
+- Fee changed to 2% farmer + 3% buyer; farmer gain ≈ +2.4 Tk/kg (example). Numbers in the project document.
