@@ -42,5 +42,6 @@ NYAJJO gives every farmer a fair price before they sell, and a safer chain to th
 Claude helped find SMS/IVR prices; the team checked the sources and the calculation
 - Claude helped turn our competitor research into a table; the team collected the sources.
 - Claude helped build the fee calculation (formulas, crop-weighted price from our DAM price data) and found the truck-fare source; the team set the inputs and checked the results.
+- Claude helped to write the vedio script(idea was mine) and lean canvas illustrations and diagram and formating(Team lead ;Airin did the necessary edits and has made the lean canvas and vedio has made by clude)
 ## License
 MIT
